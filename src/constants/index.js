@@ -101,30 +101,58 @@ const blogPosts = [
 
 const techStack = [
     {
-        category: "Frontend",
-        items: ["React.js", "Next.js", "TypeScript"],
+        category: "AI & Data Engineering",
+        items: [
+            "Python", 
+            "PyTorch", 
+            "TensorFlow", 
+            "Scikit-learn", 
+            "Pandas", 
+            "NumPy", 
+            "OCR", 
+            "Data Pipelines"
+        ],
     },
     {
-        category: "Mobile",
-        items: ["React Native", "Expo"],
+        category: "Generative AI",
+        items: [
+            "LLMs", 
+            "RAG", 
+            "Vector Databases", 
+            "Prompt Engineering", 
+            "AI Agents", 
+            "Hugging Face", 
+            "LangChain"
+        ],
     },
     {
-        category: "Styling",
-        items: ["Tailwind CSS", "Sass", "CSS"],
+        category: "Full Stack",
+        items: [
+            "React.js", 
+            "Next.js", 
+            "TypeScript", 
+            "Node.js", 
+            "Tailwind CSS", 
+            "Prisma", 
+            "PostgreSQL", 
+            "MySQL", 
+            "MongoDB"
+        ],
     },
     {
-        category: "Backend",
-        items: ["Node.js", "Express", "NestJS", "Hono"],
+        category: "DevOps & Tools",
+        items: [
+            "FastAPI", 
+            "Flask", 
+            "Git", 
+            "Docker", 
+            "CI/CD", 
+            "GCP", 
+            "AWS", 
+            "Agile/Scrum"
+        ],
     },
-    {
-        category: "Database",
-        items: ["MongoDB", "PostgreSQL"],
-    },
-    {
-        category: "Dev Tools",
-        items: ["Git", "GitHub", "Docker"],
-    },
-];
+];;
 
 const socials = [
     {

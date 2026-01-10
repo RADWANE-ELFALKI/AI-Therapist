@@ -14,7 +14,7 @@ const Terminal = () => {
 
             <div className="techstack">
                 <p>
-                    <span className="font-bold">@Niki % </span>
+                    <span className="font-bold">@Radwane % </span>
                     Show Tech Stack
                 </p>
 
@@ -26,7 +26,7 @@ const Terminal = () => {
                 <ul className="content">
                     {techStack.map(({ category, items }) => (
                         <li key={category} className="flex items-center">
-                            <Check className="check" size={20} />
+                            <Check className="check" size={30} />
                             <h3>{category}</h3>
                             <ul>
                                 {items.map((item, index) => (
