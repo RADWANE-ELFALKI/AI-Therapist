@@ -380,7 +380,7 @@ const WORK_LOCATION = {
                 },
             ],
         },
-         ▶ Project 4
+        // ▶ Project 4
         {
             id: 7,
             name: "HR AI Assistant: Intelligent Recruitment Platform",
