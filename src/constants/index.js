@@ -152,7 +152,7 @@ const techStack = [
             "Agile/Scrum"
         ],
     },
-];;
+];
 
 const socials = [
     {
@@ -253,11 +253,11 @@ const WORK_LOCATION = {
         // ▶ Project 1
         {
             id: 5,
-            name: "ocuMind AI",
+            name: "RAG Document Assistant AI",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-5", // icon position inside Finder
-            windowPosition: "top-[5vh] left-5", // optional: Finder window position
+            windowPosition: "top-[5vh] left-7", // optional: Finder window position
             children: [
                 {
                     id: 1,
@@ -309,7 +309,7 @@ const WORK_LOCATION = {
             name: "CIN Data Extraction & Management System ",
             icon: "/images/folder.png",
             kind: "folder",
-            position: "top-52 right-80",
+            position: "top-52 left-5",
             windowPosition: "top-[20vh] left-7",
             children: [
                 {
@@ -362,8 +362,8 @@ const WORK_LOCATION = {
             name: "HR AI Assistant: Intelligent Recruitment Platform",
             icon: "/images/folder.png",
             kind: "folder",
-            position: "top-10 left-80",
-            windowPosition: "top-[33vh] left-7",
+            position: "top-130 left-5",
+            windowPosition: "top-[35vh] left-7",
             children: [
                 {
                     id: 1,
@@ -410,16 +410,16 @@ const WORK_LOCATION = {
         },
         // ▶ Project 4
         {
-            id: 7,
-            name: "HR AI Assistant: Intelligent Recruitment Platform",
+            id: 8,
+            name: "AI-Therapist",
             icon: "/images/folder.png",
             kind: "folder",
-            position: "top-10 left-80",
-            windowPosition: "top-[33vh] left-7",
+            position: "top-130 left-50",
+            windowPosition: "top-[55vh] left-7",
             children: [
                 {
                     id: 1,
-                    name: "HR AI Assistant: Intelligent Recruitment Platform Project.txt",
+                    name: "AI-Therapist Project.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
@@ -506,12 +506,11 @@ const ABOUT_LOCATION = {
             position: "top-60 left-5",
             subtitle: "Meet the Developer Behind the Code",
             image: "/images/niki.jpg",
-            description: [
-                "Hey! I’m Niki 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
-                "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
-                "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
-                "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
-            ],
+            description: ["Hey, I'm Radwane, a Full Stack Developer and AI Engineer with strong expertise in Generative AI, RAG systems, and data engineering,",
+                "combined with solid experience in modern web development. Proven ability to design and deploy scalable AI-powered applications, including document",
+                " intelligence systems, recruitment AI platforms, and billing solutions. Experienced with Python, FastAPI, LLMs, vector databases, and cloud technologies,",
+                "as well as React/Next.js and backend architectures. Hands-on background in CI/CD, DevOps, and production-ready systems, with a strong focus on performance",
+                "optimization, security, and business impact. Multilingual professional with a creative, collaborative mindset and a passion for building intelligent, real-world solutions."],
         },
     ],
 };
