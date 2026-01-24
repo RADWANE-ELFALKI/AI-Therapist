@@ -38,7 +38,6 @@ const Dock = () => {
 
         const handleMouseMove = (e) => {
             const { left } = dock.getBoundingClientRect();
-
             animateIcons(e.clientX - left);
         };
 
